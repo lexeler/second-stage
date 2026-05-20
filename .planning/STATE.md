@@ -2,16 +2,16 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: executing
-stopped_at: Completed 01-02-PLAN.md
-last_updated: "2026-05-20T09:10:13.821Z"
+status: verifying
+stopped_at: Completed 01-03-PLAN.md
+last_updated: "2026-05-20T09:16:00.000Z"
 last_activity: 2026-05-20
 progress:
   total_phases: 6
-  completed_phases: 0
+  completed_phases: 1
   total_plans: 3
-  completed_plans: 2
-  percent: 67
+  completed_plans: 3
+  percent: 100
 ---
 
 # Project State
@@ -27,10 +27,10 @@ See: .planning/PROJECT.md (updated 2026-05-20)
 
 Phase: 01 (Каркас проекта, EDA и тонкий вертикальный срез) — EXECUTING
 Plan: 3 of 3
-Status: Ready to execute
+Status: Phase complete — ready for verification
 Last activity: 2026-05-20
 
-Progress: [███████░░░] 67%
+Progress: [██████████] 100%
 
 ## Performance Metrics
 
@@ -54,6 +54,7 @@ Progress: [███████░░░] 67%
 *Updated after each plan completion*
 | Phase 01-eda P01 | 8 | 3 tasks | 14 files |
 | Phase 01-eda P02 | 2min | 2 tasks | 5 files |
+| Phase 01-eda P03 | 4min | 3 tasks | 8 files |
 
 ## Accumulated Context
 
@@ -71,6 +72,8 @@ Recent decisions affecting current work:
 - [Phase ?]: [01-01]: стандартный per-row MAPE (mean(|err/y|)*100); ожидание 7.5 в verify-команде плана было ошибкой, корректно 10.0
 - [Phase ?]: [01-02]: to_panel — единый канонический контракт данных: ascii-имена, month Period, приведённые dtypes, balanced-panel ассерт внутри
 - [Phase ?]: [01-02]: experiments/eda_report.txt в .gitignore — генерируемый артефакт, воспроизводим из кода
+- [Phase ?]: [01-03]: посылка строится join-ом предсказаний на шаблон (validate=one_to_one) — new_id никогда не регенерируется
+- [Phase ?]: [01-03]: data/test.csv трекается в git — артефакт посылки < 1 МБ, история посылок по фазам
 
 ### Pending Todos
 
@@ -95,6 +98,6 @@ Items acknowledged and carried forward from previous milestone close:
 
 ## Session Continuity
 
-Last session: 2026-05-20T09:10:13.797Z
-Stopped at: Completed 01-02-PLAN.md
+Last session: 2026-05-20T09:16:00.000Z
+Stopped at: Completed 01-03-PLAN.md
 Resume file: None
