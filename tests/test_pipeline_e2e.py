@@ -7,14 +7,17 @@ vertical slice. It carries NO skip marker — it must visibly FAIL until then.
 
 import pathlib
 import subprocess
+import sys
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[1]
 
 
 def test_end_to_end_submission():
     """run_pipeline.py produces a valid data/test.csv submission."""
+    # Use the interpreter running the tests (WR-03) — a hardcoded
+    # `.venv/bin/python` breaks on CI runners, conda, and Windows layouts.
     result = subprocess.run(
-        [".venv/bin/python", "scripts/run_pipeline.py"],
+        [sys.executable, "scripts/run_pipeline.py"],
         cwd=REPO_ROOT,
         capture_output=True,
         text=True,
