@@ -26,7 +26,8 @@ findings:
   warning: 4
   info: 5
   total: 9
-status: issues_found
+  warning_resolved: 4
+status: warnings_resolved
 ---
 
 # Phase 1: Code Review Report
@@ -63,6 +64,9 @@ and with a vague message.
 
 ### WR-01: No explicit panel-vs-template id-set alignment check
 
+**Status:** RESOLVED 2026-05-20 (commit cd681df) — symmetric `new_id`
+set-equality assert added in `write_submission` before the merge.
+
 **File:** `src/submit.py:50-53`
 **Issue:** The submission writer is the *only* place store-id alignment is
 verified, and it does so indirectly: `template.merge(pred, how="left")` followed
@@ -90,6 +94,11 @@ out = template.merge(pred, on="new_id", how="left", validate="one_to_one")
 
 ### WR-02: `validate_submission` default arg writes/reads the repo-level submission path
 
+**Status:** RESOLVED 2026-05-20 (commit cd681df) — destructive defaults of
+`write_submission.out_path` and `validate_submission.path` now documented
+prominently in their docstrings. Signatures left unchanged to avoid breaking
+existing callers.
+
 **File:** `src/submit.py:61` (and `write_submission` at `src/submit.py:30`)
 **Issue:** Both `write_submission` and `validate_submission` default `out_path` /
 `path` to `SUBMISSION_CSV`, the real repo-level `data/test.csv`. The unit tests
@@ -106,6 +115,9 @@ a default of `SUBMISSION_CSV` is defensible for a CLI-style check but should be
 called out in the docstring as "validates the *committed* submission."
 
 ### WR-03: `test_pipeline_e2e.py` hardcodes `.venv/bin/python` and is non-portable
+
+**Status:** RESOLVED 2026-05-20 (commit 03a490f) — replaced the hardcoded
+interpreter path with `sys.executable`.
 
 **File:** `tests/test_pipeline_e2e.py:18`
 **Issue:** The end-to-end test shells out with a hardcoded interpreter path
@@ -125,6 +137,9 @@ result = subprocess.run(
 ```
 
 ### WR-04: `to_panel` builds `month` before asserting `year`/`month_num` are valid
+
+**Status:** RESOLVED 2026-05-20 (commit 0df2bd4) — `year`/`month_num` int64
+coercion moved above the `month` Period construction.
 
 **File:** `src/data/clean.py:104-111`
 **Issue:** `pd.to_datetime(dict(year=..., month=..., day=1))` is called on the
