@@ -100,6 +100,13 @@ def to_panel(df_raw: pd.DataFrame) -> pd.DataFrame:
     leftover = [c for c in df.columns if not c.isascii()]
     assert not leftover, f"rename left Cyrillic cols: {leftover}"
 
+    # Coerce the calendar columns to int64 *before* constructing `month`
+    # (WR-04). `pd.to_datetime` on a raw null/non-numeric `year`/`month_num`
+    # raises a context-free error; the explicit cast fails first with the
+    # offending column named (Pitfall 4).
+    for col in ("year", "month_num"):
+        df[col] = df[col].astype("int64")
+
     # Build the `month` Period column from year + month_num.
     df["month"] = pd.PeriodIndex(
         pd.to_datetime(dict(year=df["year"], month=df["month_num"], day=1)),
