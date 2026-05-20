@@ -3,15 +3,15 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: ROADMAP.md and STATE.md created; REQUIREMENTS.md traceability updated
-last_updated: "2026-05-20T09:06:18.103Z"
+stopped_at: Completed 01-02-PLAN.md
+last_updated: "2026-05-20T09:10:13.821Z"
 last_activity: 2026-05-20
 progress:
   total_phases: 6
   completed_phases: 0
   total_plans: 3
-  completed_plans: 1
-  percent: 33
+  completed_plans: 2
+  percent: 67
 ---
 
 # Project State
@@ -26,11 +26,11 @@ See: .planning/PROJECT.md (updated 2026-05-20)
 ## Current Position
 
 Phase: 01 (Каркас проекта, EDA и тонкий вертикальный срез) — EXECUTING
-Plan: 2 of 3
+Plan: 3 of 3
 Status: Ready to execute
 Last activity: 2026-05-20
 
-Progress: [███░░░░░░░] 33%
+Progress: [███████░░░] 67%
 
 ## Performance Metrics
 
@@ -53,6 +53,7 @@ Progress: [███░░░░░░░] 33%
 
 *Updated after each plan completion*
 | Phase 01-eda P01 | 8 | 3 tasks | 14 files |
+| Phase 01-eda P02 | 2min | 2 tasks | 5 files |
 
 ## Accumulated Context
 
@@ -68,6 +69,8 @@ Recent decisions affecting current work:
 - [Phase ?]: [01-01]: config.py — единый источник констант (SEED, пути, COLUMN_RENAME, lag/CV/model-стабы)
 - [Phase ?]: [01-01]: requirements.txt замораживает рантайм-стек; pytest в requirements-dev.txt вне воспроизводимого окружения
 - [Phase ?]: [01-01]: стандартный per-row MAPE (mean(|err/y|)*100); ожидание 7.5 в verify-команде плана было ошибкой, корректно 10.0
+- [Phase ?]: [01-02]: to_panel — единый канонический контракт данных: ascii-имена, month Period, приведённые dtypes, balanced-panel ассерт внутри
+- [Phase ?]: [01-02]: experiments/eda_report.txt в .gitignore — генерируемый артефакт, воспроизводим из кода
 
 ### Pending Todos
 
@@ -92,6 +95,6 @@ Items acknowledged and carried forward from previous milestone close:
 
 ## Session Continuity
 
-Last session: 2026-05-20T09:06:04.242Z
-Stopped at: ROADMAP.md and STATE.md created; REQUIREMENTS.md traceability updated
+Last session: 2026-05-20T09:10:13.797Z
+Stopped at: Completed 01-02-PLAN.md
 Resume file: None
