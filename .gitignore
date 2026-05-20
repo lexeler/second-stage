@@ -5,3 +5,6 @@ data/interim/
 !data/interim/.gitkeep
 .ipynb_checkpoints/
 .pytest_cache/
+
+# Generated EDA / experiment outputs — regenerable from code, not source
+experiments/eda_report.txt
