@@ -2,5 +2,6 @@
 __pycache__/
 *.pyc
 data/interim/
+!data/interim/.gitkeep
 .ipynb_checkpoints/
 .pytest_cache/
