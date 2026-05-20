@@ -4,14 +4,14 @@ milestone: v1.0
 milestone_name: milestone
 status: executing
 stopped_at: ROADMAP.md and STATE.md created; REQUIREMENTS.md traceability updated
-last_updated: "2026-05-20T08:59:17.679Z"
-last_activity: 2026-05-20 -- Phase 1 planning complete
+last_updated: "2026-05-20T09:06:18.103Z"
+last_activity: 2026-05-20
 progress:
   total_phases: 6
   completed_phases: 0
   total_plans: 3
-  completed_plans: 0
-  percent: 0
+  completed_plans: 1
+  percent: 33
 ---
 
 # Project State
@@ -21,16 +21,16 @@ progress:
 See: .planning/PROJECT.md (updated 2026-05-20)
 
 **Core value:** Получить модель с максимально низким MAPE на прогнозе РТО марта 2025 — каждый сэкономленный процент MAPE напрямую двигает к призовому месту.
-**Current focus:** Phase 1 — Каркас проекта, EDA и тонкий вертикальный срез
+**Current focus:** Phase 01 — Каркас проекта, EDA и тонкий вертикальный срез
 
 ## Current Position
 
-Phase: 1 of 6 (Каркас проекта, EDA и тонкий вертикальный срез)
-Plan: 0 of TBD in current phase
+Phase: 01 (Каркас проекта, EDA и тонкий вертикальный срез) — EXECUTING
+Plan: 2 of 3
 Status: Ready to execute
-Last activity: 2026-05-20 -- Phase 1 planning complete
+Last activity: 2026-05-20
 
-Progress: [░░░░░░░░░░] 0%
+Progress: [███░░░░░░░] 33%
 
 ## Performance Metrics
 
@@ -52,6 +52,7 @@ Progress: [░░░░░░░░░░] 0%
 - Trend: —
 
 *Updated after each plan completion*
+| Phase 01-eda P01 | 8 | 3 tasks | 14 files |
 
 ## Accumulated Context
 
@@ -64,6 +65,9 @@ Recent decisions affecting current work:
 - [Roadmap]: Честная time-based валидация (Фаза 2) строится до любого моделирования — главный анти-оверфит контроль
 - [Roadmap]: Лаги РТО — корневая зависимость скользящих/роста/трендовых признаков, поэтому feature engineering — одна фаза, лаги первыми
 - [Roadmap]: `SEED`-дисциплина и сохранение кода посылок начинаются с Фазы 4, не с Фазы 6
+- [Phase ?]: [01-01]: config.py — единый источник констант (SEED, пути, COLUMN_RENAME, lag/CV/model-стабы)
+- [Phase ?]: [01-01]: requirements.txt замораживает рантайм-стек; pytest в requirements-dev.txt вне воспроизводимого окружения
+- [Phase ?]: [01-01]: стандартный per-row MAPE (mean(|err/y|)*100); ожидание 7.5 в verify-команде плана было ошибкой, корректно 10.0
 
 ### Pending Todos
 
@@ -88,6 +92,6 @@ Items acknowledged and carried forward from previous milestone close:
 
 ## Session Continuity
 
-Last session: 2026-05-20 11:40
+Last session: 2026-05-20T09:06:04.242Z
 Stopped at: ROADMAP.md and STATE.md created; REQUIREMENTS.md traceability updated
 Resume file: None

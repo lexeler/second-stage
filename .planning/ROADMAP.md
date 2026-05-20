@@ -36,7 +36,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 Plans:
 **Wave 1**
-- [ ] 01-01-PLAN.md — Окружение, каркас `src/`, `config.py`, копирование данных, тестовая инфраструктура (Wave 0)
+- [x] 01-01-PLAN.md — Окружение, каркас `src/`, `config.py`, копирование данных, тестовая инфраструктура (Wave 0)
 
 **Wave 2** *(blocked on Wave 1 completion)*
 - [ ] 01-02-PLAN.md — Загрузчик, очистка, ассерт сбалансированной панели, лёгкая EDA

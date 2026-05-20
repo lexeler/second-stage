@@ -9,10 +9,10 @@
 
 ### Setup — окружение и каркас проекта
 
-- [ ] **SETUP-01**: Изолированный Python venv с зафиксированными версиями библиотек под окружение организаторов (pandas 2.3, numpy 2.3, scikit-learn 1.7, lightgbm 4.6, catboost 1.2.8, xgboost 3.1.2, optuna)
-- [ ] **SETUP-02**: Модульный каркас `src/` (config, data, features, cv, model, submit) — `.py`-модули как источник истины
-- [ ] **SETUP-03**: `config.py` с единственным `SEED` и централизованными путями, списками лагов, параметрами CV и моделей
-- [ ] **SETUP-04**: Исходные данные (`train_2.csv`, шаблон посылки) скопированы в `data/` проекта
+- [x] **SETUP-01**: Изолированный Python venv с зафиксированными версиями библиотек под окружение организаторов (pandas 2.3, numpy 2.3, scikit-learn 1.7, lightgbm 4.6, catboost 1.2.8, xgboost 3.1.2, optuna)
+- [x] **SETUP-02**: Модульный каркас `src/` (config, data, features, cv, model, submit) — `.py`-модули как источник истины
+- [x] **SETUP-03**: `config.py` с единственным `SEED` и централизованными путями, списками лагов, параметрами CV и моделей
+- [x] **SETUP-04**: Исходные данные (`train_2.csv`, шаблон посылки) скопированы в `data/` проекта
 
 ### Data — загрузка данных и EDA
 
@@ -94,10 +94,10 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| SETUP-01 | Phase 1 | Pending |
-| SETUP-02 | Phase 1 | Pending |
-| SETUP-03 | Phase 1 | Pending |
-| SETUP-04 | Phase 1 | Pending |
+| SETUP-01 | Phase 1 | Complete |
+| SETUP-02 | Phase 1 | Complete |
+| SETUP-03 | Phase 1 | Complete |
+| SETUP-04 | Phase 1 | Complete |
 | DATA-01 | Phase 1 | Pending |
 | DATA-02 | Phase 1 | Pending |
 | DATA-03 | Phase 1 | Pending |
