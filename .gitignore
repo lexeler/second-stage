@@ -8,3 +8,15 @@ data/interim/
 
 # Generated EDA / experiment outputs — regenerable from code, not source
 experiments/eda_report.txt
+.env
+.env.*
+*.pem
+*.key
+*.p12
+id_rsa
+id_ed25519
+local.properties
+*.keystore
+*.jks
+credentials.json
+secrets.json
